@@ -7,7 +7,7 @@ I'm a Computer Science & Engineering student passionate about **Data Science, An
 - 🔭 Currently working on: **Data Science & CSE Academic Projects**
 - 🌱 Currently learning: **Python, Pandas, NumPy, Scikit-Learn, SQL**
 - 💬 Ask me about: **Data Analysis, Python & Jupyter Notebook**
-- 📫 How to reach me: **Add your email or LinkedIn link here**
+- 📫 How to reach me: [Email](mailto:rmousi669@gmail.com) | [LinkedIn](https://www.linkedin.com/in/masiat-rahman-893977446/)
 
 ---
 
