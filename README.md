@@ -11,7 +11,7 @@ I'm a Computer Science & Engineering student passionate about **Data Science, An
 
 ### 🛠️ Languages & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,jupyter,git,github,vscode,c,cpp,java,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,c,cpp,java,mysql" />
 </p>
 
 ---
